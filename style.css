@@ -1,0 +1,121 @@
+body {
+    background-color: #fff0f3; /* Soft Pink */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Arial Rounded MT Bold', 'Helvetica', sans-serif;
+}
+
+.main-card {
+    background: white;
+    width: 320px;
+    min-height: 450px;
+    border-radius: 40px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(255, 182, 193, 0.5);
+    text-align: center;
+    position: relative;
+}
+
+.nav-tabs {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    background: #ffe5ec;
+    border-radius: 30px;
+    padding: 5px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 10px;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+.tab-btn.active {
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.main-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 30px;
+    object-fit: cover;
+    border: 6px solid #ffb3c1;
+    margin-top: 15px;
+}
+
+.cute-box {
+    background: #fff0f3;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 15px;
+    color: #ff4d6d;
+    font-size: 0.9rem;
+}
+
+.heart-icon, .cake {
+    font-size: 3rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+h1, h2 { color: #ff4d6d; }
+p { color: #594e52; }
+
+#balloon-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.balloon {
+    width: 50px;
+    height: 65px;
+    background-color: #ff4d6d;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.1s;
+    position: relative;
+    animation: floatBalloon 3s ease-in-out infinite;
+}
+
+.balloon::after {
+    content: "↓";
+    position: absolute;
+    bottom: -15px;
+    left: 20px;
+    color: #ffb3c1;
+}
+
+@keyframes floatBalloon {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.balloon:hover {
+    transform: scale(1.1);
+}
+
+.pop {
+    animation: popEffect 0.2s forwards;
+}
+
+@keyframes popEffect {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.4); opacity: 0.5; }
+    100% { transform: scale(0); opacity: 0; }
+}

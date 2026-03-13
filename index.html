@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Favorite Person ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="nav-tabs">
+            <button onclick="showPage('home')" class="tab-btn active">🏠</button>
+            <button onclick="showPage('memories')" class="tab-btn">📸</button>
+            <button onclick="showPage('wish')" class="tab-btn">💌</button>
+        </div>
+
+        <div id="home" class="page">
+            <div class="heart-icon">💝</div>
+            <h1>Happy Birthday, B!</h1>
+            <p>Today is all about you. Swipe through to see my surprise for you!</p>
+            <img src="boyfriend.jpg" alt="You" class="main-img">
+        </div>
+
+        <div id="memories" class="page" style="display:none;">
+            <h2>Our Moments ☁️</h2>
+            <div class="photo-grid">
+                <p>You make every day better just by being in it. ✨</p>
+                <div class="cute-box">🧸 Best Boyfriend Ever</div>
+                <div class="cute-box">🍕 My Favorite Date Partner</div>
+            </div>
+        </div>
+
+        <div id="wish" class="page" style="display:none;">
+            <h2>My Wish For You 🕯️</h2>
+            <p class="letter-text">
+                "I hope this year brings you as much happiness as you bring me. 
+                I'm so proud of everything you do!"
+            </p>
+            <div class="cake">🎂</div>
+            <p><strong>I Love You! ❤️</strong></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <button onclick="showPage('game')" class="tab-btn">🎮</button>
+
+<div id="game" class="page" style="display:none;">
+    <h2>Pop for a Prize! 🎈</h2>
+    <p>Pop them all to see your gift!</p>
+    <div id="balloon-container">
+        </div>
+    <div id="game-win" class="hidden">
+        <h3>YOU WON! 🏆</h3>
+        <p>Your prize: A massive hug and 1000 kisses! 😘</p>
+    </div>
+</div>
+</body>
+</html>
